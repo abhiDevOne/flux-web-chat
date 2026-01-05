@@ -1,0 +1,40 @@
+# --- General / OS ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- Dependency Folders ---
+node_modules/
+**/node_modules/
+
+# --- Environment & Secrets (CRITICAL) ---
+.env
+.env.local
+**/.env
+**/.env.*
+# Ignore specific backend/frontend envs if they have unique names
+backend/.env
+frontend/.env
+
+# --- Backend Specific ---
+backend/logs/
+backend/*.log
+backend/temp/
+backend/public/uploads/
+# Database files
+*.db
+*.sqlite
+
+# --- Frontend Specific ---
+frontend/dist/
+frontend/dist-ssr/
+frontend/coverage/
+
+# --- Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
