@@ -19,7 +19,7 @@ const FRONTEND_URL = process.env.FRONTEND_URL || "http://localhost:5173";
 
 const io = new Server(server, {
   cors: {
-    origin: ["https://flux-web-messenger.vercel.app", "http://localhost:5173"],
+    origin: ["https://flux-web-chat.vercel.app", "http://localhost:5173"],
     methods: ["GET", "POST", "HEAD", "PUT", "PATCH", "DELETE"],
     credentials: true, // <<< --- ADD CREDENTIALS
   },

@@ -23,7 +23,7 @@ const FRONTEND_URL = process.env.FRONTEND_URL || "http://localhost:5173";
 // 💡 Define the allowed origin(s)
 // IMPORTANT: The URL below must be actual Vercel frontend URL. Do NOT include a trailing slash (e.g., /).
 const allowedOrigins = [
-  "https://flux-web-messenger.vercel.app", // <-- VERCEL DOMAIN HERE
+  "https://flux-web-chat.vercel.app", // <-- VERCEL DOMAIN HERE
   // Add other origins if needed, e.g., for local development:
   "http://localhost:5173",
 ];

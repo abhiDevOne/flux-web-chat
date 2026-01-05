@@ -18,7 +18,7 @@ export const SocketProvider = ({ children }) => {
   useEffect(() => {
     if (authUser) {
       // Connect to the backend socket server
-      const newSocket = io("https://flux-web-messenger.onrender.com", {
+      const newSocket = io("https://flux-web-chat.onrender.com", {
         // Send the userId to the server for mapping
         query: {
           userId: authUser._id,

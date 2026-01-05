@@ -8,7 +8,7 @@ import axios from "axios";
 import { SocketProvider } from "./context/SocketContext.jsx";
 
 // --- SETTING THE LIVE BACKEND URL ---
-axios.defaults.baseURL = "https://flux-web-messenger.onrender.com";
+axios.defaults.baseURL = "https://flux-web-chat.onrender.com";
 axios.defaults.withCredentials = true; // To send/receive cookies
 
 ReactDOM.createRoot(document.getElementById("root")).render(
